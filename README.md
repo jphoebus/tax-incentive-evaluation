@@ -1,6 +1,6 @@
 # How States Check Their Tax Incentives: A Ten-State Comparison
 
-A comparison of how ten states evaluate their tax incentives: who does the work, what gets reviewed, and what happens to programs after an evaluation. Current as of September 2026.
+A comparison of how ten states evaluate their tax incentives: who does the work, what gets reviewed, and what happens to programs after an evaluation. Current as of December 2026.
 
 **Interactive version:** [jphoebus.github.io/tax-incentive-evaluation](https://jphoebus.github.io/tax-incentive-evaluation/)
 
@@ -22,9 +22,9 @@ The five states in the data center comparison (Pennsylvania, Virginia, Ohio, Mar
 
 ## What to watch
 
-- Georgia's data center exemption will come under the state's new requirement to evaluate large incentives before they expire as its 2031 sunset approaches.
+- Virginia's General Assembly receives a report from the Joint Subcommittee on Tax Policy, which voted 11–0 on Dec. 16, 2026 to forward options for the data center exemption without endorsing any (as reported). The 2027 session begins in January.
 - Maryland lawmakers can request an evaluation of the data center exemption as the repeal debate begins in January.
-- Virginia's Joint Subcommittee on Tax Policy reports on its data center exemption by December 15, 2026.
+- Georgia's data center exemption will come under the state's new requirement to evaluate large incentives before they expire as its 2031 sunset approaches.
 - Pennsylvania's data center debate may raise the question of whether sales tax exemptions belong in the Act 48 review cycle.
 
 Across all ten states, a key question is whether states time their evaluations to the moments when lawmakers must decide, such as sunsets, renewals, and budget cycles.
