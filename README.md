@@ -23,7 +23,7 @@ The five states in the data center comparison (Pennsylvania, Virginia, Ohio, Mar
 ## What to watch
 
 - Virginia's General Assembly receives a report from the Joint Subcommittee on Tax Policy, which voted 11–0 on Dec. 16, 2026 to forward options for the data center exemption without endorsing any (as reported). The 2027 session begins in January.
-- Maryland lawmakers can request an evaluation of the data center exemption as the repeal debate begins in January.
+- Maryland's 2027 session begins Jan. 13, with the Department of Legislative Services' December 2026 impact study estimating the data center exemption's cost.
 - Georgia's data center exemption will come under the state's new requirement to evaluate large incentives before they expire as its 2031 sunset approaches.
 - Pennsylvania's data center debate may raise the question of whether sales tax exemptions belong in the Act 48 review cycle.
 
